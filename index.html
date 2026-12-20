@@ -1,191 +1,122 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta
-        name="description"
-        content="Sarah Smith's UX/UI design portfolio featuring design projects, skills, and contact information."
-    >
-
+    <meta name="description" content="Sarah Smith is a Chicago UX/UI designer studying design, applied psychology, and computer science at DePaul University.">
     <title>Sarah Smith | UX/UI Designer</title>
-
     <link rel="stylesheet" href="stylesheet.css">
 </head>
-
 <body>
-
-<header class="site-header">
-
-    <div class="header-content">
-
-        <div class="brand">
-            <h1>Sarah Smith</h1>
-            <p>UX/UI • Psych • CS Student</p>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="header-content">
+            <a class="brand" href="index.html" aria-label="Sarah Smith, home">
+                <span class="brand-name">Sarah Smith</span>
+                <span class="brand-role">UX/UI Designer</span>
+            </a>
+            <nav class="nav" aria-label="Main navigation">
+                <a href="index.html" class="active" aria-current="page">Home</a>
+                <a href="#projects">Work</a>
+                <a href="aboutme.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
         </div>
+    </header>
 
-        <nav class="nav">
-            <a href="index.html" class="active">Home</a>
-            <a href="aboutme.html">About</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-
-    </div>
-
-</header>
-
-
-    <main>
-
+    <main id="main-content">
         <section class="hero">
-
             <div class="hero-text">
-
-                <p class="eyebrow">UX/UI DESIGN PORTFOLIO</p>
-
-                <h2>
-                   Designing thoughtful,<br> accessible digital experiences.
-                </h2>
-
-                <p class="intro-text">
-                   I'm Sarah, a UX/UI Design student at DePaul University with a minor in Computer Science and Applied Psychology. I enjoy creating intuitive interfaces that blend research, accessibility, and visual design.
-                </p>
-
-                <a href="#projects" class="button">
-                    View My Work
-                </a>
-
+                <p class="availability"><span aria-hidden="true"></span> Seeking Summer 2027 internships</p>
+                <p class="eyebrow">UX/UI DESIGN · APPLIED PSYCHOLOGY · COMPUTER SCIENCE</p>
+                <h1>I design clear digital experiences—and understand how they get built.</h1>
+                <p class="intro-text">I’m Sarah, a UX/UI Design student at DePaul University. I combine interface design, accessibility, psychology, and front-end thinking to turn complex ideas into experiences people can understand and use.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="button">Explore case studies</a>
+                    <a href="aboutme.html" class="text-link">More about me</a>
+                </div>
             </div>
-
         </section>
 
+        <section class="discipline-strip" aria-label="Areas of focus">
+            <div><strong>UX/UI Design</strong><span>Flows, interfaces, prototypes</span></div>
+            <div><strong>Applied Psychology</strong><span>Behavior and user needs</span></div>
+            <div><strong>Computer Science</strong><span>Feasible, build-aware decisions</span></div>
+        </section>
 
         <section class="project-section" id="projects">
-
-            <div class="section-heading">
-                <p class="eyebrow">SELECTED WORK</p>
-                <h2>Featured Projects</h2>
+            <div class="section-heading split-heading">
+                <div><p class="eyebrow">SELECTED WORK</p><h2>Three ways I solve digital problems</h2></div>
+                <p>Each case study shows the context behind the interface—not only the finished screen.</p>
             </div>
 
-            <div class="projects">
-
-                <article class="project-card">
-
-                    <div class="project-image">
-                        <span>
-                            <img src="sipsncrumb.png">
-                        </span>
-                    </div>
-
+            <div class="featured-projects">
+                <article class="project-card project-card-large">
+                    <a class="project-image" href="sips-and-crumbs.html" aria-label="Read the Sips and Crumbs case study">
+                        <img src="sipsncrumb.webp" alt="Sips and Crumbs café website shown on desktop">
+                    </a>
                     <div class="project-content">
-                        <p class="project-type">Website Design</p>
-
-                        <h3>Sips and Crumbs</h3>
-
-                        <p>
-                            A cozy café website designed to make browsing menu
-                            items and placing an order simple and enjoyable.
-                        </p>
-
-                        <a href="https://www.figma.com/design/zBjlT6VY4SoQTqJSvVg7JU/Project-Cafe?node-id=0-1&t=zkSq3e0hCy37U9MZ-1" class="project-link" target="_blank">
-                            View Project
-                        </a>
+                        <p class="project-type">Responsive UX/UI · Figma · Design system</p>
+                        <h3>Sips &amp; Crumbs</h3>
+                        <p>A desktop and mobile café experience designed to make browsing the menu and starting an order feel simple, warm, and consistent.</p>
+                        <ul class="project-tags" aria-label="Project deliverables"><li>Desktop</li><li>Mobile</li><li>Prototype</li><li>Components</li></ul>
+                        <div class="project-actions">
+                            <a class="project-link" href="sips-and-crumbs.html">Read case study</a>
+                            <a class="secondary-link" href="https://www.figma.com/design/zBjlT6VY4SoQTqJSvVg7JU/Project-Cafe?node-id=0-1&amp;t=zkSq3e0hCy37U9MZ-1" target="_blank" rel="noopener noreferrer">Open Figma</a>
+                        </div>
                     </div>
-
                 </article>
 
-
                 <article class="project-card">
-
-                    <div class="project-image">
-                        <span>
-                            <img src="port.png">
-                        </span>
-                    </div>
-
+                    <a class="project-image" href="craigslist-redesign.html" aria-label="Read the Craigslist redesign case study">
+                        <img src="craigslist_redesign.webp" alt="Redesigned Craigslist homepage with clearer search and navigation">
+                    </a>
                     <div class="project-content">
-                        <p class="project-type">UX Case Study</p>
-
-                        <h3>Portfolio Project</h3>
-
-                        <p>
-                            A UX/UI project focused on creating a clear,
-                            accessible, and user-friendly digital experience.
-                        </p>
-
-                        <a href="#">
-                            View Project
-                        </a>
-                    </div>
-
-                </article>
-
-                     <article class="project-card">
-
-                    <div class="project-image">
-                        <span>
-                            <img src="craigslist_redesign.png">
-                        </span>
-                    </div>
-
-                    <div class="project-content">
-                        <p class="project-type">UX Case Study</p>
-
+                        <p class="project-type">Interface redesign · Accessibility</p>
                         <h3>Craigslist Redesign</h3>
-
-                        <p>
-                            A UX/UI project focused on redesigning the Craigslist
-                            website to improve usability and accessibility.
-                        </p>
-
-                        
-                        <a href="https://studentweb.cdm.depaul.edu/ssmit336/assignment2.html">
-                            View Project
-                        </a>
-                    </div>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <section class="project-section" aria-labelledby="more-work-heading">
-            <div class="section-heading">
-                <p class="eyebrow">MORE WORK</p>
-                <h2 id="more-work-heading">Web Design &amp; Interactive Projects</h2>
-            </div>
-            <div class="projects">
-                <article class="project-card">
-                    <div class="project-content">
-                        <p class="project-type">Web Design</p>
-                        <h3>DePaul Coursework</h3>
-                        <p>Explore my web design assignments and projects from DePaul University.</p>
-                        <a class="project-link" href="https://studentweb.cdm.depaul.edu/ssmit336/" target="_blank" rel="noopener noreferrer">View Coursework</a>
+                        <p>A clearer structure for searching, browsing categories, scanning listings, and discovering local events.</p>
+                        <div class="project-actions">
+                            <a class="project-link" href="craigslist-redesign.html">Read case study</a>
+                            <a class="secondary-link" href="https://studentweb.cdm.depaul.edu/ssmit336/assignment2.html" target="_blank" rel="noopener noreferrer">View project</a>
+                        </div>
                     </div>
                 </article>
+
                 <article class="project-card">
+                    <a class="map-cover" href="chicago-nature-map.html" aria-label="Read the Chicago Nature Map case study">
+                        <span class="map-pin pin-one" aria-hidden="true"></span><span class="map-pin pin-two" aria-hidden="true"></span><span class="map-pin pin-three" aria-hidden="true"></span>
+                        <span class="map-line line-one" aria-hidden="true"></span><span class="map-line line-two" aria-hidden="true"></span>
+                        <span class="map-number">12</span><span class="map-label">Chicago nature destinations</span>
+                    </a>
                     <div class="project-content">
-                        <p class="project-type">Interactive Map</p>
+                        <p class="project-type">Information architecture · Front end</p>
                         <h3>Chicago Nature Map</h3>
-                        <p>An interactive guide to 12 nature preserves and outdoor spaces around Chicago.</p>
-                        <a class="project-link" href="https://studentweb.cdm.depaul.edu/ssmit336/uxd%20225%20web%20files/ChicagoNatureMap.html" target="_blank" rel="noopener noreferrer">Explore the Map</a>
+                        <p>An interactive guide that organizes 12 nature preserves and outdoor spaces into an experience built for discovery.</p>
+                        <div class="project-actions">
+                            <a class="project-link" href="chicago-nature-map.html">Read case study</a>
+                            <a class="secondary-link" href="https://studentweb.cdm.depaul.edu/ssmit336/uxd%20225%20web%20files/ChicagoNatureMap.html" target="_blank" rel="noopener noreferrer">Explore map</a>
+                        </div>
                     </div>
                 </article>
             </div>
         </section>
 
+        <section class="more-work-section" aria-labelledby="more-work-heading">
+            <div><p class="eyebrow">MORE WORK</p><h2 id="more-work-heading">Web design coursework</h2></div>
+            <p>Additional HTML and CSS assignments from DePaul, including responsive page layouts and interactive web exercises.</p>
+            <a class="button button-light" href="https://studentweb.cdm.depaul.edu/ssmit336/" target="_blank" rel="noopener noreferrer">Browse coursework</a>
+        </section>
+
+        <section class="cta-section">
+            <p class="eyebrow">LET’S WORK TOGETHER</p>
+            <h2>Looking for a thoughtful designer who can bridge people, interfaces, and technology?</h2>
+            <a class="button" href="contact.html">Get in touch</a>
+        </section>
     </main>
 
-
     <footer class="site-footer">
-        <p>&copy; 2026 Sarah Smith. All rights reserved.</p>
+        <p>&copy; 2026 Sarah Smith</p>
+        <div><a href="mailto:sar.smith.816@gmail.com">Email</a><a href="https://www.linkedin.com/in/sar03578/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
     </footer>
-
 </body>
-
 </html>

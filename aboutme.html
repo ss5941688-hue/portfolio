@@ -1,159 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="Learn about Sarah Smith, a UX/UI Design student at DePaul University with minors in Applied Psychology and Computer Science.">
     <title>About | Sarah Smith</title>
-
     <link rel="stylesheet" href="stylesheet.css">
 </head>
-
 <body>
-
-    <!-- Header -->
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
-
         <div class="header-content">
-
-            <div class="brand">
-                <h1>Sarah Smith</h1>
-                <p>UX/UI • Psych • CS Student</p>
-            </div>
-
-            <nav class="nav">
-                <a href="index.html">Home</a>
-                <a href="aboutme.html" class="active">About</a>
-                <a href="contact.html">Contact</a>
-            </nav>
-
+            <a class="brand" href="index.html" aria-label="Sarah Smith, home"><span class="brand-name">Sarah Smith</span><span class="brand-role">UX/UI Designer</span></a>
+            <nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#projects">Work</a><a href="aboutme.html" class="active" aria-current="page">About</a><a href="contact.html">Contact</a></nav>
         </div>
-
     </header>
 
-
-    <main>
-
-        <!-- About Hero -->
-        <section class="about-hero">
-
-            <div class="about-text">
-
-                <p class="eyebrow">ABOUT ME</p>
-
-                <h2>Hi, I'm Sarah.</h2>
-
-                <p class="intro-text">
-                    I'm a UX/UI Design student at DePaul University with minors
-                    in Computer Science and Applied Psychology. I enjoy designing
-                    intuitive digital experiences that combine creativity,
-                    usability, and accessibility.
-                </p>
-
-            </div>
-
+    <main id="main-content">
+        <section class="page-hero">
+            <p class="eyebrow">ABOUT ME</p>
+            <h1>Designing with curiosity, empathy, and technical context.</h1>
+            <p class="intro-text">I’m Sarah, a Chicago-based UX/UI Design student at DePaul University. My background across design, psychology, and computer science helps me consider what people need, what an interface should communicate, and how an idea can realistically be built.</p>
         </section>
 
-
-        <!-- About Content -->
-        <section class="about-content">
-
-            <div class="about-card">
-
-                <h3>Education</h3>
-
-                <p>
-                    <strong>DePaul University</strong><br>
-                    B.S. in UX/UI Design<br>
-                    Minor in Computer Science<br>
-                    Minor in Applied Psychology
-                </p>
-
+        <section class="about-intro-grid">
+            <div class="about-story">
+                <h2>Why UX/UI</h2>
+                <p>I began in computer science and became increasingly interested in the decisions that happen before development: how information is organized, why an interaction feels intuitive, and how visual choices affect whether someone can use a product confidently.</p>
+                <p>UX/UI lets me connect those questions with creativity. I enjoy taking an idea from structure and wireframes to a polished, responsive interface while keeping accessibility and implementation in view.</p>
+                <p>My customer-service experience has also taught me to listen carefully, communicate calmly, and notice needs that are not always stated directly.</p>
             </div>
-
-
-            <div class="about-card">
-
-                <h3>Design Interests</h3>
-
-                <ul>
-                    <li>User Experience (UX)</li>
-                    <li>User Interface Design (UI)</li>
-                    <li>Accessibility</li>
-                    <li>Wireframing & Prototyping</li>
-                    <li>Design Systems</li>
-                </ul>
-
-            </div>
-
-
-            <div class="about-card">
-
-                <h3>Tools</h3>
-
-                <ul>
-                    <li>Figma</li>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                    <li>Visual Studio Code</li>
-                </ul>
-
-            </div>
-
-
-            <div class="about-card">
-
-                <h3>Outside of Design</h3>
-
-                <p>
-                    When I'm not designing, I enjoy oil painting,
-                    caring for aquariums and houseplants, spending time
-                    with my dogs, and exploring new creative projects.
-                </p>
-
-            </div>
-
+            <dl class="quick-facts">
+                <div><dt>Education</dt><dd>B.S. in UX/UI Design</dd></div>
+                <div><dt>Minors</dt><dd>Applied Psychology and Computer Science</dd></div>
+                <div><dt>University</dt><dd>DePaul University</dd></div>
+                <div><dt>Expected graduation</dt><dd>Fall 2027</dd></div>
+                <div><dt>GPA</dt><dd>3.75</dd></div>
+            </dl>
         </section>
 
-
-        <!-- Fun Facts -->
-        <section class="fun-facts">
-
-            <p class="eyebrow">A FEW THINGS ABOUT ME</p>
-
-            <div class="facts-grid">
-
-                <div class="fact">
-                    🎨
-                    <h4>Creative</h4>
-                    <p>I love painting landscapes with acrylic and oil.</p>
-                </div>
-
-                <div class="fact">
-                    🐠
-                    <h4>Aquariums</h4>
-                    <p>I enjoy creating planted freshwater aquascapes. I have 3 tanks with betta fish, corydoras, and more!</p>
-                </div>
-
-                <div class="fact">
-                    💻
-                    <h4>Learning</h4>
-                    <p>I'm always improving my coding and design skills.</p>
-                </div>
-
+        <section class="capability-section">
+            <p class="eyebrow">WHAT I BRING</p>
+            <h2>A multidisciplinary design foundation</h2>
+            <div class="capability-grid">
+                <article class="capability-card"><h3>Experience design</h3><p>User flows, wireframes, responsive interface design, interactive prototypes, design systems, and accessibility-minded decisions.</p></article>
+                <article class="capability-card"><h3>Behavioral perspective</h3><p>Applied Psychology coursework that supports how I think about behavior, attention, expectations, and user needs.</p></article>
+                <article class="capability-card"><h3>Technical fluency</h3><p>HTML, CSS, JavaScript, SQL, GitHub, and a Computer Science foundation that helps me collaborate with development.</p></article>
             </div>
-
         </section>
 
+        <section class="personal-note">
+            <p class="eyebrow">OUTSIDE OF DESIGN</p>
+            <p>I paint landscapes, photograph the world around me, care for planted aquariums and houseplants, and spend time with my dogs. Those hobbies keep me observant, patient, and comfortable learning through iteration.</p>
+        </section>
+
+        <section class="cta-section"><p class="eyebrow">SEE THE WORK</p><h2>Explore how I apply that perspective to real interface projects.</h2><a class="button" href="index.html#projects">View case studies</a></section>
     </main>
-
-
-    <footer class="site-footer">
-        <p>&copy; 2026 Sarah Smith. All rights reserved.</p>
-    </footer>
-
+    <footer class="site-footer"><p>&copy; 2026 Sarah Smith</p><div><a href="mailto:sar.smith.816@gmail.com">Email</a><a href="https://www.linkedin.com/in/sar03578/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></footer>
 </body>
-
 </html>

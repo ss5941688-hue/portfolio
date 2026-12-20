@@ -1,167 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta
-        name="description"
-        content="Contact Sarah Smith, a UX/UI design student at DePaul University."
-    >
-
+    <meta name="description" content="Contact Sarah Smith about UX/UI design internships and opportunities.">
     <title>Contact | Sarah Smith</title>
-
     <link rel="stylesheet" href="stylesheet.css">
 </head>
-
 <body>
-
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
         <div class="header-content">
-
-            <div class="brand">
-                <h1>Sarah Smith</h1>
-                <p>UX/UI • Psych • CS Student</p>
-            </div>
-
-            <nav class="nav" aria-label="Main navigation">
-                <a href="index.html">Home</a>
-                <a href="aboutme.html">About</a>
-                <a href="contact.html" class="active" aria-current="page">
-                    Contact
-                </a>
-            </nav>
-
+            <a class="brand" href="index.html" aria-label="Sarah Smith, home"><span class="brand-name">Sarah Smith</span><span class="brand-role">UX/UI Designer</span></a>
+            <nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#projects">Work</a><a href="aboutme.html">About</a><a href="contact.html" class="active" aria-current="page">Contact</a></nav>
         </div>
     </header>
 
-
-    <main>
-
-        <section class="contact-hero">
-
-            <div class="contact-heading">
-                <p class="eyebrow">GET IN TOUCH</p>
-
-                <h2>Let’s connect.</h2>
-
-                <p class="contact-intro">
-                    I’m open to internships, creative collaborations, and
-                    opportunities to grow as a UX/UI designer. Feel free to
-                    send me a message.
-                </p>
-            </div>
-
+    <main id="main-content" class="contact-page">
+        <section class="page-hero">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h1>Let’s make something clear, useful, and thoughtful.</h1>
+            <p class="intro-text">I’m currently seeking UX/UI, product design, UX research, web design, and UX engineering internships for Summer 2027.</p>
         </section>
 
-
-        <section class="contact-layout">
-
-            <div class="contact-info">
-
-                <div class="contact-info-card">
-                    <p class="contact-label">Email</p>
-
-                    <a href="sar.smith.816@gmail.com">
-                        sar.smith.816@gmail.com
-                    </a>
-                </div>
-
-                <div class="contact-info-card">
-                    <p class="contact-label">LinkedIn</p>
-
-                    <a
-                        href="https://www.linkedin.com/in/sar03578"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        View my LinkedIn
-                    </a>
-                </div>
-
-                <div class="contact-info-card">
-                    <p class="contact-label">Location</p>
-
-                    <p>Chicago, Illinois</p>
-                </div>
-
-                <div class="contact-note">
-                    <h3>Currently seeking</h3>
-
-                    <p>
-                        UX/UI internships, design opportunities, and projects
-                        where I can contribute to thoughtful and accessible
-                        digital experiences.
-                    </p>
-                </div>
-
+        <section class="contact-panel" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">The best way to reach me is by email.</h2>
+            <p>I’m happy to discuss internships, student collaborations, and design opportunities. Include a little context about the role or project, and I’ll respond as soon as I can.</p>
+            <div class="contact-grid">
+                <div class="contact-card"><span>Email</span><a href="mailto:sar.smith.816@gmail.com">sar.smith.816@gmail.com</a></div>
+                <div class="contact-card"><span>LinkedIn</span><a href="https://www.linkedin.com/in/sar03578/" target="_blank" rel="noopener noreferrer">Connect with me</a></div>
+                <div class="contact-card"><span>Location</span><strong>Chicago, Illinois</strong></div>
             </div>
-
- <!----
-            <form class="contact-form" action="#" method="post">
-
-                <div class="form-group">
-                    <label for="name">Name</label>
-
-                    <input
-                        type="text"
-                        id="name"
-                        name="name"
-                        placeholder="Your name"
-                        required
-                    >
-                </div>
-
-                <div class="form-group">
-                    <label for="email">Email</label>
-
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        placeholder="yourname.gmail"
-                        required
-                    >
-                </div>
-
-                <div class="form-group">
-                    <label for="subject">Subject</label>
-
-                    <input
-                        type="text"
-                        id="subject"
-                        name="subject"
-                        placeholder="What would you like to discuss?"
-                    >
-                </div>
-
-                <div class="form-group">
-                    <label for="message">Message</label>
-
-                    <textarea
-                        id="message"
-                        name="message"
-                        rows="7"
-                        placeholder="Write your message here..."
-                        required
-                    ></textarea>
-                </div>
-
-                <button class="contact-button" type="submit">
-                    Send Message
-                </button>
-
-            </form> -->
+            <a class="button" href="mailto:sar.smith.816@gmail.com?subject=UX%2FUI%20Opportunity">Email me</a>
         </section>
-
     </main>
 
-
-    <footer class="site-footer">
-        <p>&copy; 2026 Sarah Smith. All rights reserved.</p>
-    </footer>
-
+    <footer class="site-footer"><p>&copy; 2026 Sarah Smith</p><div><a href="mailto:sar.smith.816@gmail.com">Email</a><a href="https://www.linkedin.com/in/sar03578/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></footer>
 </body>
-
 </html>
